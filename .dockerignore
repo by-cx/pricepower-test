@@ -1,0 +1,11 @@
+.git
+.github
+.history
+.vscode
+__pycache__
+*.pyc
+venv
+.venv
+cache
+data
+.codex
